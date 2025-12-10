@@ -4,7 +4,7 @@ Hi there. I've migrated all my projects off github and onto [sr.ht](https://sr.h
 There's multiple reasons for this, mostly I'm tired of all the Copilot ads, and I'm
 uncomfortable with GitHub scraping my repos without permission to train LLM models.
 
-Anyway, you can find me here: [sr.ht/~gary_moore](https://sr.ht/~gary_moore/).
+Anyway, you can find me here: [git.sr.ht/~gary_moore](https://git.sr.ht/~gary_moore/).
 
 <!--
 **doggodoge/doggodoge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
