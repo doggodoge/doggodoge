@@ -1,10 +1,7 @@
-## I've Migrated to SourceHut
+## I've Migrated to Forgejo
 
-Hi there. I've migrated all my projects off github and onto [sr.ht](https://sr.ht).
-There's multiple reasons for this, mostly I'm tired of all the Copilot ads, and I'm
-uncomfortable with GitHub scraping my repos without permission to train LLM models.
-
-Anyway, you can find me here: [git.sr.ht/~gary_moore](https://git.sr.ht/~gary_moore/).
+Hi there. I've migrated all my projects off github and onto my personal
+[git.mooremoore.net](https://git.mooremoore.net/gmoore).
 
 <!--
 **doggodoge/doggodoge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
